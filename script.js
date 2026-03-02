@@ -33,7 +33,7 @@ var arr = [
         "Name": "Juice",
         "Price": "80",
         "Category": "Beverages",
-        "Path": "images/juicesg.jpeg"
+        "Path": "images/juices.jpeg"
     },
     {
         "Name": "Cold Drink",
